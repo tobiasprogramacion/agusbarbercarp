@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(180deg, #b00000, #400000);
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 4px solid red;
+}
+
+.logo-3d {
+    font-family: 'Anton', sans-serif;
+    font-size: 46px;
+    color: white;
+    letter-spacing: 4px;
+    text-shadow:
+        2px 2px 0 #000,
+        4px 4px 0 #000,
+        6px 6px 0 #000,
+        0 0 15px red;
+}
+
+.slogan {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #ffb3b3;
+}
+
+/* TITULO */
+.titulo {
+    text-align: center;
+    margin: 20px 0;
+    color: red;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* SLIDER */
+.slider-container {
+    padding: 10px;
+}
+
+.slider-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* SLIDE */
+.slide {
+    position: relative;
+    display: block;
+    border: 2px solid red;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 0 10px #000;
+}
+
+.slide img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+}
+
+/* INFO */
+.info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    text-align: center;
+}
+
+.info h3 {
+    color: red;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.info span {
+    font-size: 13px;
+    color: white;
+}
+
+/* EFECTO */
+.slide:hover {
+    box-shadow: 0 0 20px red;
+}
+
